@@ -1,6 +1,12 @@
 name: Unpack whitepaper assets
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/unpack-assets.yml"
+      - "public/assets/sparta-three-logos.zip"
+      - "sparta-whitepaper-assets.zip"
   workflow_dispatch:
 
 permissions:
