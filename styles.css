@@ -13,3 +13,25 @@ h1 em,h2 em,.closing h2 em{font-family:"Playfair Display",Georgia,serif;font-sty
 .ecosystem-logos img{box-shadow:0 10px 28px #28114b12;border-color:#e8e1f2}
 .ecosystem-logos img.sparta-mark{filter:saturate(1.75) contrast(1.2)}
 @media(max-width:720px){h1{font-size:clamp(39px,10vw,58px)}.section h2,.closing h2{font-size:clamp(29px,8vw,38px)}}
+
+
+/* SPARTA heading direction: editorial italics in the brand blue. */
+:root{--heading-blue:#1677c8}
+h1,h2,h3,
+.section h2,.closing h2,
+.feature h3,.action-grid h3,
+.tech-panel h3,
+.progress-grid strong,
+.tech-panel li b{
+  color:var(--heading-blue);
+  font-family:"Playfair Display",Georgia,serif;
+  font-style:italic;
+  font-weight:600;
+  letter-spacing:-.025em;
+}
+h1 em,h2 em,.closing h2 em{
+  color:var(--heading-blue);
+  font-family:"Playfair Display",Georgia,serif;
+  font-style:italic;
+  font-weight:700;
+}
